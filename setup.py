@@ -27,7 +27,7 @@ setup(
     packages=[],
     py_modules=[
         "iv_model", "partial_monotonicity_model", "mediation_model",
-        "support_validation", "graph_analysis_utils", "odd_hole",
+        "support_validation", "graph_analysis_utils", "odd_hole", "as_test",
     ],
     ext_modules=ext_modules,
     cmdclass=cmdclass,

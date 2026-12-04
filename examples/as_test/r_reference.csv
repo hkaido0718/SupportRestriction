@@ -1,0 +1,6 @@
+case,statistic,critical_value,reject,K,n_draws,p_value,selected_rows_1based,r_version
+section5,2.3094010767585034,1.951315584655485,1,206,10000,0.0206,1 2,R version 4.5.2 (2025-10-31)
+section5_draws_in_memory,2.3094010767585034,1.9513155846554866,1,206,10000,0.0206,1 2,R version 4.5.2 (2025-10-31)
+section4,2.3094010767585034,2.6870057685088802,0,1,5,0.2,1 2,R version 4.5.2 (2025-10-31)
+three_inequalities,1.5,1.9631622012940726,0,1328,10000,0.1328,1 3,R version 4.5.2 (2025-10-31)
+scalar_branch,1,3.2837228680397526,0,,,,,R version 4.5.2 (2025-10-31)
